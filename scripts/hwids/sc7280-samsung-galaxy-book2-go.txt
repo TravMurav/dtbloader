@@ -1,0 +1,33 @@
+Computer Information
+--------------------
+BiosVendor: SAMSUNG ELECTRONICS CO., LTD.
+BiosVersion: P00AKR.026.221229.WY.1140
+BiosMajorRelease: 5
+BiosMinorRelease: 13
+BiosReleaseDate: 12/29/2022
+FirmwareMajorRelease: ff
+FirmwareMinorRelease: ff
+Manufacturer: SAMSUNG ELECTRONICS CO., LTD.
+Family: Galaxy Book Series
+ProductName: Galaxy Book2 Go 5G
+ProductSku: GALAXY A5A5-PAKR
+EnclosureKind: a
+BaseboardManufacturer: SAMSUNG ELECTRONICS CO., LTD.
+BaseboardProduct: NP345XNA-KA2UK
+Hardware IDs
+------------
+{7777d423-fb14-56c0-adb1-11dccd6ea6c4}   <- Manufacturer + Family + ProductName + ProductSku + BiosVendor + BiosVersion + BiosMajorRelease + BiosMinorRelease
+{44536077-24e7-51c7-aa4c-6e16cea8d6d9}   <- Manufacturer + Family + ProductName + BiosVendor + BiosVersion + BiosMajorRelease + BiosMinorRelease
+{6e7019cf-4a30-50fb-9294-9c5b452bf88a}   <- Manufacturer + ProductName + BiosVendor + BiosVersion + BiosMajorRelease + BiosMinorRelease
+{567d0749-eecd-5b91-9139-34e6f15e06c9}   <- Manufacturer + Family + ProductName + ProductSku + BaseboardManufacturer + BaseboardProduct
+{21f454a4-8847-500e-bbe7-23918772e6c9}   <- Manufacturer + Family + ProductName + ProductSku
+{f9ac8f71-a77b-597a-b30e-dfa452be4b4c}   <- Manufacturer + Family + ProductName
+{c3da3498-96da-53ae-b994-9942279d6134}   <- Manufacturer + ProductSku + BaseboardManufacturer + BaseboardProduct
+{47d84a92-b231-5bf8-aa5d-fa9bd466df87}   <- Manufacturer + ProductSku
+{7e5f5e7e-859e-5e24-a6c4-299fe1234f53}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{adbcb057-fe5a-55e5-83f6-a49a2e96383b}   <- Manufacturer + ProductName
+{36f17b9c-84fb-5e27-b5b1-247919a5a5db}   <- Manufacturer + Family + BaseboardManufacturer + BaseboardProduct
+{f139ecb6-912d-56a7-b140-9ba326833643}   <- Manufacturer + Family
+{b5ba5e91-fdc7-52c1-85b5-9a0da49c298f}   <- Manufacturer + EnclosureKind
+{33dcfaaa-59f1-573b-b49c-8f67b129e59d}   <- Manufacturer + BaseboardManufacturer + BaseboardProduct
+{ca0158e4-038b-5a84-8037-1b3cbf948d8a}   <- Manufacturer
