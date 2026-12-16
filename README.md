@@ -116,7 +116,7 @@ dtbloader will look for the dtb files in the partition it was installed on. It w
 > bootloader related partitions.
 
 > [!TIP]
-> If SecureBoot is enabled, dtbloader will save the DTB hash into an uefi varialbe and show a warning
+> If SecureBoot is enabled, dtbloader will save the DTB hash into an uefi variable and show a warning
 > in case the hash changes. Hash will be updated automatically after.
 
 ## Acknowledgements

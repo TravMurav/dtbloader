@@ -37,7 +37,7 @@ do
 			exit 0 ;;
 		*)
 			usage
-			echo "Unkown option: -$OPTARG"
+			echo "Unknown option: -$OPTARG"
 			echo
 			exit 1 ;;
 	esac
