@@ -69,13 +69,13 @@ static EFI_STATUS load_dtb(EFI_HANDLE ImageHandle, struct device *dev, UINT8 **d
 
 	EFI_FILE_HANDLE volume = GetVolume(ImageHandle);
 	if (!volume) {
-		Print(L"Cant open volume\n");
+		Print(L"Can't open volume\n");
 		return EFI_INVALID_PARAMETER;
 	}
 
 	EFI_FILE_HANDLE dtb_file = open_dtb(volume, dev->dtb);
 	if (!dtb_file) {
-		Print(L"Cant open the file\n");
+		Print(L"Can't open the file\n");
 		return EFI_NOT_FOUND;
 	}
 
